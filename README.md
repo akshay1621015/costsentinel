@@ -139,6 +139,4 @@ At enterprise scale (500+ vendors, 10+ projects):
 Estimated **₹2-5 Cr annual savings** per large construction company
 
 ## 👤 Built By
-Akshay Tyagi | MBA (Business Analytics) | IIM Sambalpur,
-Abhay Singh Jamwal | MBA (Business Analytics) | IIM Sambalpur,
-Parth Kodape | MBA (Business Analytics) | IIM Sambalpur
+Akshay Tyagi | MBA (Business Analytics) | IIM Sambalpur
