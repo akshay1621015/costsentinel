@@ -36,7 +36,7 @@ Return ONLY JSON:
 }}"""
 
         resp = groq_client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role":"user","content":prompt}],
             temperature=0.1
         )
@@ -79,7 +79,7 @@ Return ONLY JSON:
 }}"""
 
     resp = groq_client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role":"user","content":prompt}],
         temperature=0.2
     )
@@ -184,7 +184,7 @@ Give a specific, data-backed answer in 2-3 sentences maximum.
 Mention specific numbers, item names, or percentages from the data."""
 
     resp = groq_client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role":"user","content":prompt}],
         temperature=0.1
     )

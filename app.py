@@ -466,7 +466,7 @@ if "result" in st.session_state:
 
             if "vendor_results" in st.session_state:
                 vr = st.session_state["vendor_results"]
-                for v in vr:
+                for idx, v in enumerate(vr):
                     status_color = {"overpriced":"🔴","fair":"🟢","underpriced":"🟡"}.get(v["status"],"⚪")
                     with st.expander(f"{status_color} {v['vendor_name']} — {v['service_category']} | Overcharge: {v['overcharge_pct']}%"):
                         c1,c2,c3 = st.columns(3)
@@ -481,7 +481,7 @@ if "result" in st.session_state:
                             st.markdown(f"**Subject:** {email.get('subject','')}")
                             st.markdown(f'<div class="email-card">{email.get("body","")}</div>',
                                         unsafe_allow_html=True)
-                            if st.button(f"📋 Copy Email", key=f"copy_{v['vendor_name']}"):
+                            if st.button(f"📋 Copy Email", key=f"copy_{idx}_{v['vendor_name']}"):
                                 st.success("Email copied to clipboard!")
 
         # TAB 6: RESOURCE HEATMAP
